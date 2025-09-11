@@ -42,8 +42,11 @@ body {
 }
 
 #redes-sociais {
-    text-align: right;
-   
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+
 }
 
 #redes-sociais img {
@@ -52,11 +55,12 @@ body {
     border-radius: 50%;
     box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.575);
     box-sizing: border-box;
-    
+
 }
-#redes-sociais img:hover{
+
+#redes-sociais img:hover {
     border: 2px solid rgba(255, 255, 255, 0.705);
-    transform: translate(-3px,-3px);
+    transform: translate(-3px, -3px);
     box-shadow: 5px 5px 10x black;
-    transition-duration: 0.4s;
+    transition-duration: 0.2s;
 }
